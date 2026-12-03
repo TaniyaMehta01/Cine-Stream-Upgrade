@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # CINE-STREAM – Next.js 15 Movie Explorer
 
 A responsive Next.js 15 (App Router) movie discovery application upgraded from the Vite + React SPA to Server-Side Rendering (SSR), Server/Client Component isolation, and dynamic SEO metadata injection using the TMDB REST API.
@@ -94,3 +95,6 @@ Cine-Stream-Upgraded/
 ## Notes
 - Without `TMDB_API_KEY` configured, the app runs in demo mode with sample movie data across SSR, search, pagination, and `/movie/[id]`.
 - Movie data is provided by TMDB. This product uses the TMDB API but is not endorsed or certified by TMDB.
+=======
+# Cine-Stream-Upgrade
+>>>>>>> 152c57a2f4e052d05f8c21b0d827b5f6dd43a4f4
